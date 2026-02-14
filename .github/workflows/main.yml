@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>บ้านทรงไทย 4 ภาค</title>
+  <style>
+    body {
+      font-family: 'Sarabun', Arial, sans-serif;
+      background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 50%, #fbc2eb 100%);
+      margin: 0;
+      padding: 0;
+      color: #222;
+      min-height: 100vh;
+    }
+    .banner {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .banner h1 {
+      color: #fff;
+      font-size: 2.8em;
+      font-weight: 700;
+      z-index: 2;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    }
+    .banner-shape {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .banner-shape svg {
+      width: 100%; height: 100%; display: block;
+    }
+    header {
+      background: none;
+      color: #fff;
+      text-align: center;
+      padding: 0;
+    }
+    nav {
+      margin: 24px 0 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+    }
+    nav button {
+      background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      padding: 12px 32px;
+      font-size: 1.1em;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(67,233,123,0.12);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    nav button:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 6px 18px rgba(67,233,123,0.18);
+    }
+    main {
+      max-width: 950px;
+      margin: 32px auto;
+      background: rgba(255,255,255,0.95);
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      padding: 40px 32px 32px 32px;
+    }
+    h2 {
+      color: #6a82fb;
+      margin-top: 36px;
+      font-size: 1.6em;
+      font-weight: 700;
+    }
+    ul {
+      margin: 12px 0 24px 32px;
+      font-size: 1.08em;
+    }
+    .region {
+      margin-bottom: 40px;
+      border-left: 6px solid #fc5c7d;
+      padding-left: 18px;
+      background: linear-gradient(90deg, #fbc2eb22 0%, #a1c4fd22 100%);
+      border-radius: 8px;
+    }
+    .img-section {
+      text-align: center;
+      margin: 24px 0;
+    }
+    .img-section img {
+      max-width: 70%;
+      border-radius: 16px;
+      box-shadow: 0 4px 18px rgba(106,130,251,0.13);
+      border: 3px solid #fff;
+    }
+    .source {
+      font-size: 0.98em;
+      color: #888;
+      margin-top: 36px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1>บ้านทรงไทย 4 ภาค</h1>
+    <div class="banner-shape">
+      <svg viewBox="0 0 1440 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,160 C320,220 1120,60 1440,160 L1440,0 L0,0 Z" fill="#fff" fill-opacity="0.18"/>
+        <circle cx="220" cy="60" r="60" fill="#43e97b" fill-opacity="0.13"/>
+        <circle cx="1220" cy="120" r="40" fill="#fc5c7d" fill-opacity="0.13"/>
+      </svg>
+    </div>
+  </div>
+  <header>
+    <p style="font-size:1.2em;color:#444;margin-top:18px;">รู้จักเอกลักษณ์บ้านไทยพื้นถิ่น เหนือ กลาง อีสาน ใต้</p>
+    <nav>
+      <button onclick="document.getElementById('north').scrollIntoView({behavior: 'smooth'})">ภาคเหนือ</button>
+      <button onclick="document.getElementById('northeast').scrollIntoView({behavior: 'smooth'})">ภาคอีสาน</button>
+      <button onclick="document.getElementById('central').scrollIntoView({behavior: 'smooth'})">ภาคกลาง</button>
+      <button onclick="document.getElementById('south').scrollIntoView({behavior: 'smooth'})">ภาคใต้</button>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>บ้านไทยพื้นถิ่นคืออะไร</h2>
+      <ul>
+        <li>สิ่งปลูกสร้างที่ไม่ได้ออกแบบโดยสถาปนิกโดยตรง (Vernacular Architecture) แต่เกิดจากภูมิปัญญาของผู้คนในท้องถิ่น</li>
+        <li>ใช้วัสดุที่หาได้ใกล้ตัว เทคนิคก่อสร้างของท้องถิ่น ตอบสนองกับภูมิอากาศ วิถีชีวิต สิ่งแวดล้อม</li>
+      </ul>
+    </section>
+    <section>
+      <h2>ลักษณะโดยรวมที่เหมือนกัน</h2>
+      <ul>
+        <li>บ้านที่ยกใต้ถุนสูง — ช่วยกันน้ำท่วม ใช้ใต้ถุนประโยชน์อื่น ๆ และช่วยระบายอากาศ</li>
+        <li>หลังคาทรงจั่วหรือทรงที่เอื้อต่อการไหลของน้ำฝนและระบายความร้อน</li>
+        <li>ใช้วัสดุธรรมชาติ เช่น ไม้ ไม้เนื้อแข็ง ไม้ไผ่</li>
+        <li>มีพื้นที่กลางบ้าน หรือพื้นที่เปิดโล่ง / ชาน / เฉลียง เพื่อใช้ชีวิตเชื่อมกับธรรมชาติและเปิดรับลม</li>
+      </ul>
+    </section>
+    <div class="img-section">
+      <img src="https://www.baanlaesuan.com/app/uploads/2020/01/vernacular_architecture-099.jpg" alt="บ้านไทยพื้นถิ่น 4 ภาค">
+    </div>
+    <section class="region" id="north">
+      <h2>🏠 ภาคเหนือ</h2>
+      <div class="img-section">
+  <img src="https://www.baanlaesuan.com/app/uploads/2020/01/tt20230308-024.jpg" alt="บ้านภาคเหนือ บ้านกาแล" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/7/7e/Traditional_Lanna_house_in_Chiang_Mai.jpg';" />
+        <div style="font-size:0.9em;color:#888;">ภาพจากบ้านและสวน</div>
+      </div>
+      <ul>
+        <li>เอกลักษณ์โดดเด่น เช่น “เรือนกาแล” — สร้างโดยใช้ไม้เนื้อแข็ง มีการประดับตกแต่งไม้สลักที่ยอดจั่ว</li>
+        <li>ผนังมักปิดค่อนข้างมิดชิด มีหน้าต่างไม่เยอะ เพื่อกันลมเย็นและอากาศหนาว</li>
+        <li>มี “ฝาไหล” ที่สามารถเลื่อนเปิด-ปิด เพื่อปรับความรับลมได้ตามสภาพอากาศ</li>
+      </ul>
+    </section>
+    <section class="region" id="northeast">
+      <h2>🏠 ภาคอีสาน</h2>
+      <div class="img-section">
+  <img src="https://www.baanlaesuan.com/app/uploads/2020/01/tt20230308-011.jpg" alt="บ้านภาคอีสาน เฮือน" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/2/2e/Isan_house_Khon_Kaen.jpg';" />
+        <div style="font-size:0.9em;color:#888;">ภาพจากบ้านและสวน</div>
+      </div>
+      <ul>
+        <li>มีรูปแบบเฮือนเด่น 3 ประเภท: เฮือนเกย, เฮือนแฝด, เฮือนโข่ง</li>
+        <li>เฮือนครัวมักจะแยกออกจากบ้านหลัก เพื่อป้องกันควันและกลิ่นเข้าบ้าน และลดความร้อน</li>
+        <li>หลังคาลาดชันน้อยกว่าบ้านภาคอื่น ๆ</li>
+      </ul>
+    </section>
+    <section class="region" id="central">
+      <h2>🏠 ภาคกลาง</h2>
+      <div class="img-section">
+  <img src="https://media.discordapp.net/attachments/976101614962233365/1418265594540851442/Thap_Khwan.jpg?ex=68cd7e43&is=68cc2cc3&hm=578f469c07e33b80cfd8b00d732fc9556bd69d08b55eed02c1d926cae03d2ff8&=&format=webp&width=1344&height=1006" alt="บ้านภาคกลาง เรือนไทย" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/2/2c/Traditional_Thai_house_Bangkok.jpg';" />
+        <div style="font-size:0.9em;color:#888;">ภาพจากบ้านและสวน</div>
+      </div>
+      <ul>
+        <li>มีหลายรูปแบบ เช่น เรือนเครื่องสับ, เรือนเครื่องผูก, เรือนเครื่องก่อ (อิฐ ปูน) ขึ้นกับฐานะและพื้นที่</li>
+        <li>บ้านมักยกใต้ถุนสูง มีชานบ้านกว้าง เชื่อมพื้นที่ภายนอก-ภายในบ้าน</li>
+        <li>หลังคาทรงจั่ว อาจมีการตกแต่งด้านจั่ว เช่น “เหงา” “หางปลา”</li>
+      </ul>
+    </section>
+    <section class="region" id="south">
+      <h2>🏠 ภาคใต้</h2>
+      <div class="img-section">
+  <img src="https://www.baanlaesuan.com/app/uploads/2020/01/tt20230308-042.jpg" alt="บ้านภาคใต้ เรือนไทย" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/6/6e/Southern_Thai_house_Nakhon_Si_Thammarat.jpg';" />
+        <div style="font-size:0.9em;color:#888;">ภาพจากบ้านและสวน</div>
+      </div>
+      <ul>
+        <li>มีสองแบบ คือ เรือนไทยพุทธ และเรือนไทยมุสลิม โดยทั้งสองมีลักษณะที่แตกต่างกันตามวัฒนธรรมและความเชื่อทางศาสนา</li>
+        <li>หลังคามีหลายทรง เช่น ปั้นหยา จั่ว และแบบ “มนิลา” (บลานอ)</li>
+        <li>การใช้วัสดุไม้ มุงหลังคาหรือวัสดุมุงที่ทนฝน ใช้เฉลียง/ชาน/ชายคายื่นยาวเพื่อกันฝนและแดด</li>
+        <li>มีการเปิดโล่งของตัวบ้านมากขึ้นในแบบเรือนไทยมุสลิม เช่น ห้องนอน ห้องละหมาดอาจมีขนาดเล็กและมีการกั้นไม่มาก ส่วนรับแขก/hall ห้องโถง และครัวอยู่ด้านหลังและแยกออก</li>
+      </ul>
+    </section>
+    
+    <div class="source">
+      แหล่งข้อมูล: “รู้จักเอกลักษณ์ บ้านไทยพื้นถิ่น 4 ภาค เหนือ/กลาง/อีสาน/ใต้” จาก บ้านและสวน
+    </div>
+    <div style="margin-top:24px; text-align:center; color:#666; font-size:1.08em;">
+      จัดทำโดย <b>เมฆาวัฒน์, พลาธิป, สิทธินนธ์</b> (งานส่งอาจารย์)
+    </div>
+  </main> 
+</body>
+</html>
